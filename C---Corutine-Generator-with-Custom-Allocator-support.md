@@ -1,5 +1,4 @@
-`/* Copyright (c) 2025, Oracle and/or its affiliates. */
-
+`
 #pragma once
 
 #include <bit>
