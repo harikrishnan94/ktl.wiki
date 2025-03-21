@@ -1,4 +1,3 @@
-`
 #pragma once
 
 #include <bit>
@@ -713,4 +712,3 @@ class generator {
   };
 };
 }  // namespace ktl
-`
